@@ -1,0 +1,232 @@
+/* ================= RESET ================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary: #22c55e;
+  --primary-dark: #16a34a;
+  --dark: #020617;
+  --dark-light: #0f172a;
+  --text: #e5e7eb;
+  --muted: #94a3b8;
+  --radius: 18px;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: var(--dark-light);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.hero-img {
+  width: 100%;
+  max-width: 420px;       /* controla no desktop */
+  aspect-ratio: 2 / 3;   /* proporção vertical */
+  object-fit: contain;   /* NÃO corta a imagem */
+  margin: 0 auto 30px;
+  display: block;
+  border-radius: 20px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.35);
+}
+
+
+/* ================= UTILIDADES ================= */
+.section {
+  padding: 80px 20px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.section.dark {
+  background: var(--dark);
+  border-radius: var(--radius);
+}
+
+.section.highlight {
+  background: linear-gradient(135deg, var(--primary-dark), var(--primary));
+  border-radius: var(--radius);
+}
+
+.center {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.center-text {
+  text-align: center;
+  max-width: 700px;
+  margin: auto;
+}
+
+.small-text {
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin-top: 20px;
+}
+
+/* ================= HERO ================= */
+.hero {
+  min-height: 100vh;
+  background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.hero-content {
+  max-width: 700px;
+}
+
+.hero h1 {
+  font-size: 2.6rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.hero p {
+  font-size: 1.15rem;
+  margin-bottom: 35px;
+  color: #ecfdf5;
+}
+
+/* ================= BOTÕES ================= */
+.btn {
+  display: inline-block;
+  padding: 15px 38px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.btn.primary {
+  background: var(--dark);
+  color: var(--primary);
+}
+
+.btn.secondary {
+  background: var(--primary);
+  color: var(--dark);
+}
+
+.btn.big {
+  font-size: 1.1rem;
+  padding: 18px 45px;
+}
+
+.btn:hover {
+  transform: scale(1.06);
+  opacity: 0.9;
+}
+
+/* ================= TÍTULOS ================= */
+h2 {
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.section.highlight h2 {
+  color: #fff;
+}
+
+/* ================= GRID / CARDS ================= */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 30px;
+}
+
+.card {
+  background: var(--dark);
+  padding: 30px;
+  border-radius: var(--radius);
+  box-shadow: 0 0 25px rgba(34, 197, 94, 0.15);
+  transition: 0.3s;
+}
+
+.card h3 {
+  color: var(--primary);
+  margin-bottom: 15px;
+  font-size: 1.2rem;
+}
+
+.card p {
+  font-size: 0.95rem;
+  color: var(--text);
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+/* ================= BENEFÍCIOS ================= */
+.benefits {
+  list-style: none;
+  max-width: 600px;
+  margin: auto;
+  margin-bottom: 40px;
+}
+
+.benefits li {
+  background: var(--dark);
+  padding: 15px 20px;
+  border-radius: 12px;
+  margin-bottom: 12px;
+  font-size: 0.95rem;
+  box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+/* ================= CTA FINAL ================= */
+.section.cta {
+  background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+  border-radius: var(--radius);
+  text-align: center;
+}
+
+.section.cta h2 {
+  color: #fff;
+}
+
+.section.cta p {
+  color: #ecfdf5;
+  margin-bottom: 30px;
+}
+
+/* ================= FOOTER ================= */
+footer {
+  background: var(--dark);
+  text-align: center;
+  padding: 30px 15px;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+/* ================= RESPONSIVO ================= */
+@media (max-width: 600px) {
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  h2 {
+    font-size: 1.7rem;
+  }
+
+  .btn {
+    width: 100%;
+    text-align: center;
+  }
+}
