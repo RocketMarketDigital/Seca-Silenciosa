@@ -32,7 +32,7 @@ animatedElements.forEach(el => {
 
 /* ================= BOTÃO FLUTUANTE MOBILE ================= */
 const floatingBtn = document.createElement('a');
-floatingBtn.href = 'https://pay.kiwify.com.br/fSTFrTf';
+floatingBtn.href = 'https://wa.me/5571993003735?text=Oi,%20quero%20emagrecer%20e%20receber%20o%20guia';
 floatingBtn.innerText = 'Começar Agora';
 floatingBtn.style.position = 'fixed';
 floatingBtn.style.bottom = '15px';
@@ -78,3 +78,4 @@ setTimeout(() => {
     floatingBtn.style.display = 'block';
   }
 }, 8000);
+
